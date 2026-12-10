@@ -27,7 +27,7 @@ export interface ColorFamily {
 export const MEMORYKPR_IMAGES: Record<string, ShowcaseImage> = {
   ownerDesktop: {
     id: 'mkpr-owner-desktop',
-    src: '/work/memoryKPR-Story-Album-Wedding-Owner-View.png',
+    src: '/work/memoryKPR-Story-Album-Wedding-Owner-View.webp',
     alt: 'memoryKPR Juniper & Ferris wedding story album desktop creator view with sidebar navigation, memory counts, and chapter links',
     title: 'Story Album: Desktop View',
     role: 'Desktop Creator View',
@@ -41,7 +41,7 @@ export const MEMORYKPR_IMAGES: Record<string, ShowcaseImage> = {
   },
   guestMobile: {
     id: 'mkpr-guest-mobile',
-    src: '/work/memoryKPR-Story-Album-Wedding-Guest-View-Mobile.png',
+    src: '/work/memoryKPR-Story-Album-Wedding-Guest-View-Mobile.webp',
     alt: 'memoryKPR Juniper & Ferris wedding story album mobile guest view with full-bleed hero photography and one-tap Add to Album button',
     title: 'Story Album: Mobile Guest View',
     role: 'Mobile Guest View',
@@ -54,7 +54,7 @@ export const MEMORYKPR_IMAGES: Record<string, ShowcaseImage> = {
   },
   reels: {
     id: 'mkpr-reels',
-    src: '/work/memoryKPR-Reels.png',
+    src: '/work/memoryKPR-Reels.webp',
     alt: 'memoryKPR Reel Builder workspace with live 9:16 preview, drag-to-reorder filmstrip, duration slider, aspect ratio and resolution controls',
     title: 'Reel Builder',
     role: 'Interactive Editor',
@@ -68,7 +68,7 @@ export const MEMORYKPR_IMAGES: Record<string, ShowcaseImage> = {
   },
   designSettings: {
     id: 'mkpr-design-settings',
-    src: '/work/memoryKPR-Create-Story-Album-Design-Settings.png',
+    src: '/work/memoryKPR-Create-Story-Album-Design-Settings.webp',
     alt: 'memoryKPR Story Design step showing cover photo upload and live HEX color picker popover',
     title: 'Album Design Settings (Step 5 of 7)',
     role: 'Setup Flow',
@@ -82,7 +82,7 @@ export const MEMORYKPR_IMAGES: Record<string, ShowcaseImage> = {
   },
   photoContestMarketing: {
     id: 'mkpr-contest-marketing',
-    src: '/work/memorykpr-landing-page-section-3.png',
+    src: '/work/memorykpr-landing-page-section-3.webp',
     alt: 'memoryKPR Photo Contest software landing page section with QR code scan preview, entry notification cards, and email export callout',
     title: 'Photo Contest Landing Page',
     role: 'Product Marketing',
@@ -99,7 +99,7 @@ export const MEMORYKPR_IMAGES: Record<string, ShowcaseImage> = {
 export const MLC_IMAGES: Record<string, ShowcaseImage> = {
   dashboard: {
     id: 'mlc-dashboard',
-    src: '/work/01-dashboard.png',
+    src: '/work/01-dashboard.webp',
     alt: 'MyLifeCatcher mobile home dashboard showing greeting, Ask Margot assistant input, weekly calendar strip, and recipe cards',
     title: 'Home Dashboard & Ask Margot',
     role: 'Mobile Home',
@@ -112,7 +112,7 @@ export const MLC_IMAGES: Record<string, ShowcaseImage> = {
   },
   recipeDetail: {
     id: 'mlc-recipe-detail',
-    src: '/work/03-save-from-anywhere.png',
+    src: '/work/03-save-from-anywhere.webp',
     alt: 'MyLifeCatcher Street Corn Chicken Tacos recipe detail screen with TikTok source badge, cost per serving savings pill, Chef Margot mode, and 1x ingredient scaler',
     title: 'Recipe Detail Screen',
     role: 'Recipe View',
@@ -125,7 +125,7 @@ export const MLC_IMAGES: Record<string, ShowcaseImage> = {
   },
   mealPlanning: {
     id: 'mlc-meal-planning',
-    src: '/work/04-meal-planning.png',
+    src: '/work/04-meal-planning.webp',
     alt: 'MyLifeCatcher Meal Plan mobile calendar with Mon-Sun week selector, Breakfast/Lunch/Dinner/Snacks filter pills, and recipe cards',
     title: 'Weekly Meal Plan',
     role: 'Calendar & Meals',
@@ -138,7 +138,7 @@ export const MLC_IMAGES: Record<string, ShowcaseImage> = {
   },
   webRecipes: {
     id: 'mlc-web-recipes',
-    src: '/work/mlc-landing-page-section-2.png',
+    src: '/work/mlc-landing-page-section-2.webp',
     alt: 'MyLifeCatcher desktop web recipe gallery showing recipe cards, mood tags, prep and cook times, and save actions',
     title: 'Web Recipe Discovery',
     role: 'Desktop Web',
@@ -152,7 +152,7 @@ export const MLC_IMAGES: Record<string, ShowcaseImage> = {
   },
   statesMatrix: {
     id: 'mlc-states-matrix',
-    src: '/work/mlc-states-matrix.png',
+    src: '/work/mlc-states-matrix.webp',
     alt: 'MyLifeCatcher returning user dashboard exploration showing seven everyday states side by side',
     title: 'Returning User Dashboard States',
     role: 'Layout Exploration',
@@ -165,7 +165,7 @@ export const MLC_IMAGES: Record<string, ShowcaseImage> = {
   },
   colorSystem: {
     id: 'mlc-color-system',
-    src: '/work/mlc-colors-system.png',
+    src: '/work/mlc-colors-system.webp',
     alt: 'MyLifeCatcher pastel palette sheet organizing Coral, Sunset, Turquoise, and Teal across Background, Accent, and Readable Text shades',
     title: 'Pastel Color Palette & Typography',
     role: 'Visual System',
