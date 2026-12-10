@@ -5,7 +5,7 @@ import Icon from "../Shared/icon";
 export default function Footer() {
     return (
         <div className="flex flex-col justify-center items-center absolute bottom-0 right-2 sm:right-10">
-            <p className="font-serif text-white opacity-70 text-xl sm:text-2xl">LET'S CONNECT</p>
+            <p className="font-serif text-white opacity-70 text-xl sm:text-2xl">LET&apos;S CONNECT</p>
             <div className="hidden sm:flex justifty-center items-center">
                 <a target="_blank" href="https://github.com/StrixOSG" rel="noopener noreferrer" tabIndex={0}>
                     <Icon iconPath={IconPath.github} width={50} height={50}></Icon>

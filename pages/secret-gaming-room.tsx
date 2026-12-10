@@ -13,7 +13,7 @@ const MySwal = withReactContent(Swal);
 export default function SecretGamingRoom() {
     useEffect(() => {
         infoModal();
-    })
+    }, [])
     return (
         <div className={`${styles.zoomWidthAndHeight} relative bg-black`}>
             <Head>
@@ -37,7 +37,7 @@ export default function SecretGamingRoom() {
                             <button className="text-white text-3xl" onClick={() => infoModal()}><RiInformationLine /></button>
                         </div>
                         <TransformComponent wrapperClass={styles.zoomWidthAndHeight} contentClass={styles.zoomWidthAndHeight}>
-                            <img src="/secret-gaming-room.svg" />
+                            <img src="/secret-gaming-room.svg" alt="Secret gaming room hidden-object illustration" />
                         </TransformComponent>
                     </React.Fragment>
                 )}
@@ -52,7 +52,7 @@ function infoModal() {
         confirmButtonText: 'Close',
         html: <div>
             <p className="text-3xl">You found my secret hideaway 😎</p>
-            <p className="text-xl text-left mt-2">Have a look around and find the <b>13 names</b> I've hidden around the room. These are some of the people who've helped develop my passion for Computer Science</p>
+            <p className="text-xl text-left mt-2">Have a look around and find the <b>13 names</b> I&apos;ve hidden around the room. These are some of the people who&apos;ve helped develop my passion for Computer Science</p>
             <p className="text-small text-left mt-2"><b>Disclaimer:</b> For the best experience view this on a desktop or laptop screen. Mobile devices may not be able to display all the names</p>
         </div>
     })
@@ -64,7 +64,7 @@ function hintsModal() {
         confirmButtonText: 'Close',
         html: <div className="space-y-2">
             <p className="text-3xl">Top Secret Hints 🤫</p>
-            <p className="text-xl text-left">This is a very very challenging mini game. Here's some hints on the locations of each name that can be found in the room:</p>
+            <p className="text-xl text-left">This is a very very challenging mini game. Here&apos;s some hints on the locations of each name that can be found in the room:</p>
             <DropdownItem title='Top Secret Hint #1' description='Lower half of the purple neon light on the wall'></DropdownItem>
             <DropdownItem title='Super Secret Hint #2' description='Outer ring of the larger bottom blue hexagon light on the wall'></DropdownItem>
             <DropdownItem title='Uber Secret Hint #3' description='Back half of the plane ✈️'></DropdownItem>

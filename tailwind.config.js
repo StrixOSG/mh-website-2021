@@ -1,15 +1,19 @@
+/** @type {import('tailwindcss').Config} */
 module.exports = {
+  darkMode: 'class',
   content: [
-    "./pages/**/*.tsx",
-    "./pages/secret-gaming-room.tsx",
-    "./pages/can-you-guess-it/index.tsx",
+    "./app/**/*.{js,ts,jsx,tsx}",
+    "./pages/**/*.{js,ts,jsx,tsx}",
     "./components/**/*.{js,ts,jsx,tsx}",
   ],
   theme: {
     fontFamily: {
       'sans': ['"Outfit"', 'ui-sans-serif', 'system-ui'],
       'serif': ['"Bree Serif"', 'ui-serif', 'Georgia'],
-      'display': ['"Baloo Tamma 2"']
+      'display': ['"Baloo Tamma 2"'],
+      'work': ['var(--font-geist-sans)', 'ui-sans-serif', 'system-ui', '-apple-system', 'sans-serif'],
+      'editorial': ['var(--font-instrument-serif)', 'ui-serif', 'Georgia', 'serif'],
+      'mono': ['var(--font-geist-mono)', 'ui-monospace', 'SFMono-Regular', 'monospace'],
     },
     extend: {
       //https://www.tailwindshades.com/ - Step down (3)

@@ -2,9 +2,18 @@ import Image from "next/image";
 import React, { useState } from "react";
 import { IconPath } from "../../../constants/icon-path";
 
-export default function DropdownItem({ iconPath = null, title = 'test', description = 'test', iconStyle = '', urlText = 'Learn More', url = null }) {
+interface DropdownItemProps {
+    iconPath?: string | null;
+    title?: string;
+    description?: string;
+    iconStyle?: string;
+    urlText?: string;
+    url?: string | null;
+}
 
-    let [expanded, setExpanded] = useState(false);
+export default function DropdownItem({ iconPath = null, title = 'test', description = 'test', iconStyle = '', urlText = 'Learn More', url = null }: DropdownItemProps) {
+
+    const [expanded, setExpanded] = useState(false);
 
     if (!expanded) {
         return (

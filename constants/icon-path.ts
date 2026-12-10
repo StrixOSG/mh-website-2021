@@ -47,6 +47,7 @@ export enum IconPath {
     arGlasses = '/icons/ar-glasses.svg',
     arStand = '/icons/ar-stand.svg',
     memoryKPR = '/icons/logos/memorykpr.png',
+    myLifeCatcher = '/icons/logos/mylifecatcher.png',
     urmaps = '/icons/logos/urmaps.png',
     wizard = '/icons/wizard.svg',
     arrowDown = '/icons/arrow-down-s-line.svg',

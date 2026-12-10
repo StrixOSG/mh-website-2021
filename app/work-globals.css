@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+  }
+}
+
+::selection {
+  background-color: rgba(20, 113, 105, 0.18);
+}
+
+.dark ::selection {
+  background-color: rgba(94, 234, 212, 0.22);
+}
