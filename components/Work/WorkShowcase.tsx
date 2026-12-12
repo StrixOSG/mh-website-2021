@@ -3,6 +3,7 @@
 import React, { useEffect, useState, useSyncExternalStore } from 'react';
 import { motion, MotionConfig, useScroll, useSpring } from 'framer-motion';
 import {
+  ArrowDown,
   ArrowUpRight,
   Mail,
   Moon,
@@ -217,7 +218,7 @@ export default function WorkShowcase() {
               <div className="inline-flex items-center gap-2 rounded-full border border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-900 px-3 py-1 text-xs text-neutral-600 dark:text-neutral-300 shadow-sm">
                 <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" />
                 <span className="font-mono text-[11px]">
-                  Regina, SK · Remote Canada · Design Engineer
+                  Regina, SK · Remote Canada · Full-Stack Developer &amp; UI/UX Designer
                 </span>
               </div>
 
@@ -235,21 +236,29 @@ export default function WorkShowcase() {
 
               <div className="mt-7 flex flex-wrap items-center gap-3">
                 <a
+                  href="#memorykpr"
+                  onClick={() => setActiveSection('memorykpr')}
+                  className="inline-flex items-center gap-1.5 rounded-lg bg-neutral-950 dark:bg-white px-4 py-2.5 text-sm font-medium text-white dark:text-neutral-950 transition-opacity hover:opacity-90"
+                >
+                  <span>Explore Work</span>
+                  <ArrowDown className="h-4 w-4" />
+                </a>
+                <a
                   href="https://app.mylifecatcher.com/s/4at9Ux3g25"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 rounded-lg bg-neutral-950 dark:bg-white px-4 py-2.5 text-sm font-medium text-white dark:text-neutral-950 transition-opacity hover:opacity-90"
+                  className="inline-flex items-center gap-1.5 rounded-lg border border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-900 px-4 py-2.5 text-sm font-medium text-neutral-800 dark:text-neutral-200 transition-colors hover:border-neutral-300 dark:hover:border-neutral-700"
                 >
                   <span>Live MyLifeCatcher Demo</span>
                   <ArrowUpRight className="h-4 w-4" />
                 </a>
                 <a
-                  href="https://memorykpr.com/photo-contest-software/"
+                  href="https://app.memorykpr.com/kpr/a7c2954e-adad-4165-8f42-64c65f97b01e/story/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1.5 rounded-lg border border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-900 px-4 py-2.5 text-sm font-medium text-neutral-800 dark:text-neutral-200 transition-colors hover:border-neutral-300 dark:hover:border-neutral-700"
                 >
-                  <span>memoryKPR Live Page</span>
+                  <span>memoryKPR Live Album</span>
                   <ArrowUpRight className="h-4 w-4" />
                 </a>
 
@@ -344,6 +353,15 @@ export default function WorkShowcase() {
 
             <div className="flex flex-wrap items-center gap-2">
               <a
+                href="https://app.memorykpr.com/kpr/a7c2954e-adad-4165-8f42-64c65f97b01e/story/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 rounded-lg bg-neutral-950 dark:bg-white px-3 py-1.5 text-xs font-medium text-white dark:text-neutral-950 transition-opacity hover:opacity-90"
+              >
+                <span>Live Story Album</span>
+                <ArrowUpRight className="h-3.5 w-3.5" />
+              </a>
+              <a
                 href="https://memorykpr.com"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -394,9 +412,10 @@ export default function WorkShowcase() {
                 Design &amp; UI
               </p>
               <p className="mt-2 text-sm leading-relaxed text-neutral-700 dark:text-neutral-300">
-                Over six years I have shaped interfaces across the whole platform, from reusable
-                Tailwind components and multi-step setup flows to responsive albums and landing
-                pages. The screens below are a few recent examples.
+                Over six years I have shaped interfaces across the whole platform, adapting a
+                Tailwind UI kit into a custom reusable Angular component library and building
+                multi-step setup flows, responsive albums, and product landing pages. The screens
+                below are a few recent examples.
               </p>
             </StaggerItem>
             <StaggerItem className="rounded-xl border border-neutral-200/80 dark:border-neutral-800/90 bg-white dark:bg-neutral-900/50 p-5 transition-all duration-200 hover:-translate-y-0.5 hover:border-neutral-300 dark:hover:border-neutral-700">
@@ -479,7 +498,7 @@ export default function WorkShowcase() {
                 MyLifeCatcher
               </h2>
               <p className="mt-1 text-sm sm:text-base text-neutral-600 dark:text-neutral-400">
-                Lead Developer &amp; Visual Designer · Family Organization App for Web, iOS &amp; Android
+                CTO &amp; Full Stack Developer · Family Organization App for Web, iOS &amp; Android
               </p>
             </div>
 
@@ -598,11 +617,11 @@ export default function WorkShowcase() {
               Testing Real States &amp; Color Contrast Early
             </h2>
             <p className="mt-3 text-sm sm:text-base leading-relaxed text-neutral-600 dark:text-neutral-400">
-              Before locking a design into production, I like to explore how a screen holds up
-              across real everyday scenarios and make sure the colors stay easy to read. Over the
-              years I have worked with tools like Figma, Adobe XD, Illustrator, and Canva for quick
-              visuals; lately I pair Claude Design directly with code to test layout ideas and color
-              palettes fast, then fine-tune the spacing, typography, and Tailwind styles by hand.
+              Before locking a design into production, I like to test how a screen holds up across
+              real everyday scenarios and make sure the colors stay easy to read. I have worked with
+              tools like Figma, Illustrator, Inkscape, SVG, and Canva, and lately I pair AI tools
+              like Claude Design directly with code to explore layout ideas and color palettes fast
+              before fine-tuning spacing, typography, and Tailwind styles by hand.
             </p>
           </ScrollReveal>
 
@@ -664,7 +683,7 @@ export default function WorkShowcase() {
               <StaggerItem className="rounded-xl border border-neutral-200/80 dark:border-neutral-800 bg-white dark:bg-neutral-900/50 p-5 transition-all duration-200 hover:-translate-y-0.5 hover:border-neutral-300 dark:hover:border-neutral-700">
                 <div className="flex flex-wrap items-baseline justify-between gap-2">
                   <h3 className="text-sm font-semibold text-neutral-950 dark:text-white">
-                    Lead Developer &amp; Designer (Contract) · MyLifeCatcher
+                    CTO &amp; Full Stack Developer · MyLifeCatcher
                   </h3>
                   <span className="font-mono text-xs text-neutral-500 dark:text-neutral-400">
                     Dec 2024 to Present
